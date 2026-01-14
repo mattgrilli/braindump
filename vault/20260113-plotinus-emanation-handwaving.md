@@ -59,6 +59,8 @@ Plotinus is trying to solve a problem created by his own assumptions:
 
 If you reject premise 1 (perfect, unchanging source), the whole problem dissolves.
 
+But there's a deeper issue: **the very structure of thought requires duality** (subject-object, thinker-thought). Any attempt to explain how unity becomes multiplicity must use categories that already presuppose multiplicity. See [[20260929-structure-of-reality-breaks-categories|Why the Structure of Reality Breaks Our Categories]] for the full argument.
+
 ## Modern Parallel
 
 Similar hand-waving appears in:
@@ -70,6 +72,7 @@ When the mechanism is mysterious, we use metaphors and call it explanation.
 
 ## Related Concepts
 
+- [[20260929-structure-of-reality-breaks-categories|Why the Structure of Reality Breaks Our Categories]] - the deeper structural problem with all "One to Many" explanations
 - [[20260113-how-to-use-zettelkasten|Zettelkasten method]] - ironically, better at handling emergence than Plotinus
 - Process philosophy - rejects static perfection entirely
 - Aristotelian causation - at least tries to be mechanistic
