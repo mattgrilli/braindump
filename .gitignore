@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+.env
+public/
+.quartz-cache/
+.obsidian/workspace*
+.obsidian/workspace.json

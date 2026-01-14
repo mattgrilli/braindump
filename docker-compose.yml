@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  braindump:
+    build: .
+    container_name: braindump
+    ports:
+      - "8080:8080"
+    volumes:
+      # Mount your vault directory
+      - ./vault:/app/content:ro
+      # Persist the build output
+      - quartz-public:/app/public
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
+
+volumes:
+  quartz-public:
