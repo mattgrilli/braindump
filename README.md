@@ -46,11 +46,27 @@ You can also open the `vault/` folder in Obsidian desktop app for a native editi
 
 ## Adding Notes
 
-Just tell me your ideas and I'll create markdown files in the vault. Each note gets:
+You have **two modes** for capturing ideas:
 
+### Mode 1: Direct Capture (Immediate)
+Just tell me your ideas in conversation and I'll create proper notes immediately:
 - Timestamp-based filename (e.g., `20260113192200-idea-title.md`)
-- Markdown formatting
+- Proper markdown formatting
 - Wiki-style links to related notes `[[other-note]]`
+- Relevant tags added
+
+**Best for:** Clear, focused ideas you want to discuss and organize now.
+
+### Mode 2: Inbox → Process (Batch)
+Dump raw thoughts into `vault/inbox/` then tell me "process my inbox":
+- Quick capture without formatting
+- Paste conversation snippets
+- Brain dump multiple scattered thoughts
+- I'll extract and create proper notes later
+
+**Best for:** Quick capture, pasting old conversations, batch processing.
+
+See [Inbox Processing Workflow](vault/20260113-inbox-processing-workflow.md) for details.
 
 ## Features
 
